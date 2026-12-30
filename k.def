@@ -1,0 +1,23 @@
+LIBRARY KERNEL32.dll
+EXPORTS
+CreateThread
+Sleep
+GetModuleHandleA
+VirtualProtect
+VirtualQuery
+ReadProcessMemory
+WriteProcessMemory
+CreateFileA
+WriteFile
+ReadFile
+CloseHandle
+GetModuleFileNameA
+GetCurrentProcessId
+GetTickCount64
+GetCurrentThreadId
+VirtualAlloc
+__C_specific_handler
+QueryPerformanceCounter
+QueryPerformanceFrequency
+LoadLibraryA
+GetProcAddress
